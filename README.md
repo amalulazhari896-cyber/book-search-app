@@ -4,4 +4,4 @@
 
    Nama: Amalul Azhari
    NIM: 24146078
-   Link Streamlit: (akan diisi setelah deploy)
+   Link Streamlit: Link Streamlit: https://book-search-app-ixgsn2zyf8ivafakkdaz6k.streamlit.app
